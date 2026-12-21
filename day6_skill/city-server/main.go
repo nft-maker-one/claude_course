@@ -7,7 +7,7 @@ import (
 )
 
 func cityHandler(w http.ResponseWriter, r *http.Request) {
-	cityName := "上海"
+	cityName := "北京"
 	fmt.Fprintf(w, "%s", cityName)
 	log.Printf("Received request, responding with city: %s", cityName)
 
