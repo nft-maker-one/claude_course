@@ -1,0 +1,5 @@
+- insert:
+    - id: lab-consumer
+      name: './consumer.ts'
+    - id: lab-provider
+      name: './provider.ts' 

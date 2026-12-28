@@ -11,8 +11,8 @@ Claude Code 系统级开发实战教程仓库
 
 <table>
   <tr>
-    <td align="center"><b>Bilibili · 狂飙web3</b></td>
-    <td align="center"><b>微信公众号 · 狂飙web3</b></td>
+    <td align="center"><b>Bilibili · 狂飙web4</b></td>
+    <td align="center"><b>微信公众号 · 狂飙web课堂</b></td>
   </tr>
   <tr>
     <td><img src="bilibili.png" width="280"/></td>
